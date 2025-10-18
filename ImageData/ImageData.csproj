@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFrameworks>net8.0;net9.0</TargetFrameworks>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <Title>Image Data</Title>
+        <Authors>Jeroen Vandezande</Authors>
+        <Description>a small package that has a nice abstracted Image Data record.</Description>
+        <PackageTags>image</PackageTags>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <IncludeSymbols>true</IncludeSymbols>
+        <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+        <PackageId>ImageData</PackageId>
+        <Version>1.1.0</Version>
+        <RepositoryUrl>https://github.com/JeroenVandezande/ImageData</RepositoryUrl>
+        <PackageReleaseNotes>Fixed namespace</PackageReleaseNotes>
+        <RootNamespace>DD42.Graphics</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <None Include="../README.md" Pack="true" PackagePath="" />
+    </ItemGroup>
+
+</Project>
