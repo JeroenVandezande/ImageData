@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <Title>Image Data Skia Extension</Title>
+        <Authors>Jeroen Vandezande</Authors>
+        <Description>Extension method for the ImageData object to convert it to a Skia Bitmap.</Description>
+        <PackageTags>image, skia, imagedata</PackageTags>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <IncludeSymbols>true</IncludeSymbols>
+        <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+        <PackageId>ImageData.Skia</PackageId>
+        <Version>1.0.0</Version>
+        <RepositoryUrl>https://github.com/JeroenVandezande/ImageData</RepositoryUrl>
+        <PackageReleaseNotes>Initial Release</PackageReleaseNotes>
+        <RootNamespace>DD42.Graphics</RootNamespace>
+    </PropertyGroup>
+
+    <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+      <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    </PropertyGroup>
+
+    <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+      <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="ImageData" Version="1.1.0" />
+      <PackageReference Include="SkiaSharp" Version="3.119.2" />
+    </ItemGroup>
+
+</Project>
